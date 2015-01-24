@@ -18,7 +18,7 @@
 
 ゲストの内部でfactoryの起動方法は，
 ```
-cd app
+cd /vagrant/app
 sudo bundle exec ruby web-frontend.rb
 ```
 となります．
